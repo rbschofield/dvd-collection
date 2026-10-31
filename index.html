@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17283d">
+<meta name="description" content="Search our home movie collection.">
+<title>Our Movie Collection</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="head"><div class="mark">▶</div><div><div class="eyebrow">THE HOME LIBRARY</div><h1>Our Movie Collection</h1></div></div></header>
+<main>
+<p class="intro">Find a movie in our collection.</p>
+<section class="stats">
+<div><b id="total">—</b><span>catalog entries</span></div>
+<div><b id="unique">—</b><span>unique titles</span></div>
+<div><b id="dupes">—</b><span>duplicate groups</span></div>
+</section>
+<section class="catalog">
+<label class="search"><span>⌕</span><input id="q" type="search" placeholder="Search movie titles…" autocomplete="off"><button id="clear" aria-label="Clear search" hidden>×</button></label>
+<div class="tools"><label>Sort <select id="sort"><option value="az">Title A–Z</option><option value="za">Title Z–A</option><option value="original">Original order</option></select></label><label class="check"><input id="dupesOnly" type="checkbox"> Duplicates only</label></div>
+<div class="listhead"><h2>Movies</h2><span id="count">Loading…</span></div>
+<div id="list" aria-live="polite">Loading collection…</div>
+<p id="empty" hidden>No matching movies. Try another search.</p>
+</section>
+<footer>Shared movie list · Updates when the catalog is republished</footer>
+</main>
+<script src="app.js"></script>
+</body></html>
