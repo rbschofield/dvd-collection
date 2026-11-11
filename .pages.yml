@@ -1,0 +1,23 @@
+media: media
+
+content:
+  - name: dvd-collection
+    label: DVD Collection
+    type: file
+    path: movies.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        type: string
+        readonly: true
+      - name: title
+        type: string
+        label: Title
+        required: true
+      - name: edition
+        type: string
+        label: Edition / Notes
+      - name: location
+        type: string
+        label: Location (photo)

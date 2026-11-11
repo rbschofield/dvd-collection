@@ -19,8 +19,55 @@ The source CSV's **Format** column was intentionally discarded. The remaining co
 5. Select branch `main` and folder `/(root)`, then save.
 6. Once published, visit `https://YOUR-GITHUB-USERNAME.github.io/dvd-collection/`.
 
-## Updating
-Edit `movies.json`, commit, and push. GitHub Pages republishes automatically.
+## Updating the catalog with Pages CMS
+
+Pages CMS provides a browser-based editor to manage the movie catalog without directly editing JSON files.
+
+### Getting started
+
+1. **Visit Pages CMS**: Open [https://app.pagescms.org/](https://app.pagescms.org/) in your browser.
+
+2. **Sign in with GitHub**: Click "Sign in with GitHub" and authorize Pages CMS to access your GitHub account.
+
+3. **Select your repository**: Search for and select the `dvd-collection` repository.
+
+4. **Select the branch**: Choose the `main` branch (the default production branch).
+
+5. **Access the DVD Collection editor**: Once authenticated, Pages CMS will display the "DVD Collection" in the sidebar, showing a table-based editor for your movies.
+
+### Editing movies
+
+In the editor table, you can:
+
+- **Title** — Edit the movie title (required field)
+- **Edition / Notes** — Add or modify edition information (optional)
+- **Location (photo)** — Update the location reference or photo reference (optional)
+
+The `id` field is read-only and automatically maintained.
+
+To add a new movie, use the "Add item" button at the bottom of the table. To remove a movie, select the item and use the delete option.
+
+### Saving changes
+
+- Changes are automatically saved to `movies.json` and committed to the `main` branch on GitHub.
+- Each edit creates a new commit with your changes.
+- GitHub Pages automatically republishes the website within seconds of each commit.
+
+### Publishing to the website
+
+Once you commit changes through Pages CMS:
+
+1. GitHub Pages automatically detects the update to `main`.
+2. The website rebuilds and publishes to `https://YOUR-GITHUB-USERNAME.github.io/dvd-collection/`.
+3. The new or updated movies appear on the live site within seconds.
+
+## Manual updating
+
+If you prefer, you can still edit `movies.json` directly:
+
+1. Edit the file in your text editor or GitHub's web editor.
+2. Commit and push your changes to the `main` branch.
+3. GitHub Pages republishes automatically.
 
 ## Notes
 This is a read-only static catalog: both phones see the same published list, but adding or correcting a title requires updating `movies.json` and pushing the change to GitHub. GitHub Pages websites are public by default; do not store private information here. No external libraries, APIs, backend, or database are used.
