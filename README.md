@@ -59,7 +59,9 @@ Once you commit changes through Pages CMS:
 
 1. GitHub Pages automatically detects the update to `main`.
 2. The website rebuilds and publishes to `https://YOUR-GITHUB-USERNAME.github.io/dvd-collection/`.
-3. The new or updated movies appear on the live site within seconds.
+3. After publishing completes, load or reload the website to fetch the latest catalog. Existing bookmarks keep working; the website address does not change.
+
+To verify an update, add a movie in Pages CMS, wait for GitHub Pages to publish, then open or reload your existing bookmark and search for the title. Delete a movie, wait for the next publication, and reload again to confirm it no longer appears. If it does not, check that the latest Pages deployment has completed and reload the page.
 
 ## Manual updating
 
